@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia do Karate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="banner" onclick="goHome()" title="Voltar ao início">
+        <div class="banner-bg"></div>
+        <div class="banner-content">
+            <h1>Dia Mundial do Karate</h1>
+            <p>Disciplina • Honra • Respeito • Superação</p>
+        </div>
+        <div class="banner-hint">Clique para voltar ao início</div>
+    </header>
+
+    <nav>
+        <a onclick="showPage('inicio')">Início</a>
+        <a onclick="showPage('historia')">A História</a>
+        <a onclick="showPage('valores')">Filosofia e Valores</a>
+    </nav>
+
+    <main class="container">
+        
+        <section id="inicio" class="page active">
+            <h2>Bem-vindo ao Caminho das Mãos Vazias</h2>
+            <p>O Dia Mundial do Karate é uma data especial dedicada a celebrar uma das artes marciais mais praticadas e respeitadas em todo o mundo. Mais do que socos e chutes, o karate é um estilo de vida focado no autoconhecimento e na disciplina.</p>
+
+            <h2>25 de Outubro: O Dia Mundial do Caratê (World Karate Day)</h2>
+            <p>Esta é a data mais tradicional e celebrada pela comunidade marcial.</p>
+            <p><strong>Por que essa data?</strong> Em 25 de outubro de 1936, os grandes mestres de Okinawa se reuniram em uma assembleia histórica. Foi nesse dia que eles decidiram formalmente adotar o termo "Karate" (Mão Vazia) no lugar dos nomes antigos.</p>
+            <p><strong>Como é comemorado?</strong> Em Okinawa, centenas de caratecas se reúnem na famosa rua Kokusai Dori para fazer demonstrações massivas de Kata (formas). No resto do mundo, academias fazem treinos especiais.</p>
+
+            <div class="image-container">
+                <img src="https://th.bing.com/th/id/R.2ff1fcb290c8d36352aa2ddedbb8e07e?rik=1eLZekX5aGEx%2bA&riu=http%3a%2f%2fimages6.fanpop.com%2fimage%2fphotos%2f43100000%2fKarate-kid-1984-the-karate-kid-43180084-1920-1040.jpg&ehk=qplFe3yJlrG%2biwQsddH2Ps6SpgnWTQzsYB7HaYG%2bwbw%3d&risl=&pid=ImgRaw&r=0" alt="The Karate Kid 1984">
+                <span class="image-caption">O Karate na cultura pop: cena icônica do filme The Karate Kid (1984).</span>
+            </div>
+
+            <h2>O Karate no Brasil</h2>
+            <p>No cenário nacional, a introdução do caratê está diretamente ligada à imigração japonesa. Embora os primeiros imigrantes tenham chegado em 1908, a prática começou a se estruturar fortemente a partir da década de 1950, com a chegada de grandes mestres pioneiros como Shikan Akamine e Yasutaka Tanaka, que fundaram as primeiras escolas e formaram os primeiros faixas-pretas brasileiros.</p>
+            <p>Além do tradicional dia 25 de outubro, a data de 17 de junho também é celebrada no meio esportivo como o Dia do Caratê. Essa data ganhou força recente para homenagear o momento histórico em que a arte marcial foi oficialmente aceita pelo Comitê Olímpico Internacional para fazer parte dos Jogos Olímpicos.</p>
+             
+            <h2>O Dia da Estreia Olímpica</h2>
+            <p>Embora a decisão de incluir o esporte tenha acontecido anos antes, o dia oficial em que o caratê fez sua primeira luta em uma Olimpíada foi:</p>
+            <p><strong>5 de Agosto de 2021</strong><br>Nos Jogos Olímpicos de Tóquio 2020 (que foram adiados e realizados em 2021 devido à pandemia da COVID-19).</p>
+            <p>As competições aconteceram na lendária arena Nippon Budokan, em Tóquio — o mesmo lugar considerado o "templo das artes marciais" e onde o caratê foi apresentado ao Japão décadas atrás. Foi um retorno triunfal às suas raízes.</p>
+
+            <div class="image-container">
+                <img src="https://imgresizer.eurosport.com/unsafe/2560x1440/filters:format(jpeg)/origin-imgresizer.eurosport.com/2021/08/05/3195045-65456173-2560-1440.jpg" alt="Estreia Olímpica do Karate">
+                <span class="image-caption">Competição histórica de Karate nos Jogos Olímpicos de Tóquio na arena Nippon Budokan.</span>
+            </div>
+        </section>
+
+        <section id="historia" class="page">
+            <h2>As Raízes em Okinawa</h2>
+            <p>O karate se desenvolveu na ilha de Okinawa, no Japão, a partir de influências de artes marciais chinesas. Originalmente, a prática era conhecida apenas como "Te" (Mão) e foi aperfeiçoada como um método de autodefesa pela população local.</p>
+            
+            <div class="image-container">
+                <img src="https://cdn.shopify.com/s/files/1/0646/4097/files/Biografia_de_Gichin_Funakoshi._Fundador_del_estilo_de_Karate_Shotokan_2_1024x1024.jpg?v=1555064636" alt="Mestre Gichin Funakoshi">
+                <span class="image-caption">Mestre Gichin Funakoshi, o pai do Karate moderno.</span>
+            </div>
+
+            <h2>A Transformação no Japão (Século XX)</h2>
+            <p>Até o início dos anos 1900, o caratê era ensinado em segredo, de pai para filho. Tudo mudou graças a um homem: Gichin Funakoshi.</p>
+            <p>Ele adaptou a arte para que ela pudesse ser ensinada publicamente nas escolas de Okinawa.</p>
+            <p>Em 1922, Funakoshi foi ao Japão demonstrar a arte para o Imperador. Os japoneses adoraram.</p>
+            <p><strong>Mudança de Nome:</strong> Para tornar a arte mais aceitável ao nacionalismo japonês da época, o ideograma que significava "Mão Chinesa" foi alterado para "Mão Vazia" (Kara = Vazia; Te = Mão). Nascia o Karate-Do.</p>
+        </section>
+
+        <section id="valores" class="page">
+            <h2>Filosofia e Valores do Karate</h2>
+            <p>O karate é muito mais do que uma arte marcial ou um esporte de combate. Conhecido como <strong>Karate-Do</strong>, expressão que significa "o caminho das mãos vazias", ele representa uma filosofia de vida baseada no desenvolvimento físico, mental e espiritual. Desde sua origem em Okinawa, no Japão, o karate foi criado não apenas como forma de defesa pessoal, mas também como um método de formação do caráter e da disciplina humana.</p>
+
+            <p>Entre os principais valores ensinados pelo karate está o <strong>respeito</strong>, considerado uma das bases da prática marcial. O carateca aprende a respeitar seus mestres, colegas, adversários e a si próprio. Esse valor é demonstrado em pequenos gestos dentro do dojo, como o cumprimento antes e depois dos treinos, simbolizando humildade e consideração pelo próximo.</p>
+
+            <p>Outro princípio fundamental é a <strong>disciplina</strong>. O treinamento constante exige dedicação, foco e comprometimento, ajudando o praticante a desenvolver responsabilidade e autocontrole. Com o tempo, o karate ensina que a verdadeira força não está apenas no poder físico, mas também na capacidade de controlar emoções, impulsos e atitudes diante das dificuldades da vida.</p>
+
+            <div class="image-container">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiCQyOlvihU1CzLQTn95OX7nkCfE6Vpr4pJQ&s" alt="Filosofia e Valores do Karate">
+                <span class="image-caption">O karate ensina disciplina, respeito, honra e autocontrole.</span>
+            </div>
+
+            <p>A filosofia do karate também valoriza a <strong>humildade</strong> e a <strong>perseverança</strong>. Mesmo os mestres mais experientes continuam aprendendo e aperfeiçoando suas técnicas, mostrando que sempre há espaço para evolução. Além disso, o praticante aprende a superar desafios através da repetição, do esforço contínuo e da determinação, entendendo que os obstáculos fazem parte do crescimento pessoal.</p>
+
+            <p>Outro valor importante é a <strong>honra</strong>, relacionada à honestidade, integridade e responsabilidade. O karate incentiva o indivíduo a agir corretamente dentro e fora do dojo, mantendo uma postura ética e respeitosa em todas as situações. A <strong>coragem</strong> também faz parte dessa filosofia, não como incentivo à violência, mas como a capacidade de enfrentar desafios e dificuldades com equilíbrio e confiança.</p>
+
+            <div class="image-container">
+                <img src="https://saomiguel.pr.gov.br/wp-content/uploads/2025/08/KARATE-OURO-JAPAO-1-scaled.jpg" alt="Atleta brasileira Isabel Cardoso no Mundial de Karatê no Japão">
+                <span class="image-caption">Isabel Cardoso celebra a conquista da medalha de ouro no Mundial de Karatê no Japão, levando o nome do Brasil ao topo do pódio internacional.</span>
+            </div>
+
+            <p>Um dos ensinamentos mais conhecidos do karate afirma que: <em>"no karate não existe primeiro ataque".</em> Essa frase resume a essência pacífica da arte marcial, mostrando que ela deve ser utilizada apenas para defesa e proteção. O verdadeiro objetivo do karate não é criar pessoas agressivas, mas formar indivíduos equilibrados, conscientes e preparados para agir com sabedoria.</p>
+
+            <p>Grande parte desses ensinamentos está presente no <strong>Dojo Kun</strong>, o código moral do karate, que orienta os praticantes a buscar a formação do caráter, seguir o caminho da razão, esforçar-se constantemente, respeitar o próximo e conter o espírito de agressão. Dessa forma, o karate ultrapassa os limites do esporte e se transforma em um verdadeiro caminho de desenvolvimento humano, ensinando valores que podem ser levados para toda a vida.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><b>FEITO POR:</b> Isaac Barbosa da Silva</p>
+        <p><b>MATRÍCULA:</b> UC:25200189</p>
+        <p><b>INSTITUIÇÃO:</b> Universidade Católica de Brasília (UCB)</p>
+        <hr>
+        <p>&copy; 2026 Celebração do Dia do Karate.</p>
+    </footer>
+
+    <script>
+        /* Mudança de Abas */
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+        }
+
+        /* Rolagem Suave */
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /* Retorno ao Início */
+        function goHome() {
+            showPage('inicio');
+            scrollToTop();
+        }
+
+        /* Efeito Parallax no Banner */
+        const bannerBg = document.querySelector('.banner-bg');
+        window.addEventListener('scroll', () => {
+            const scroll = window.pageYOffset;
+            bannerBg.style.transform = `translateY(${scroll * 0.4}px)`;
+        });
+    </script>
+
+</body>
+</html>
